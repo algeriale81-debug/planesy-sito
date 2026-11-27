@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PlanEsy – L’App che rende easy la gestione dei tuoi appuntamenti</title>
+  <meta name="description" content="PlanEsy è l’app che rende easy la gestione dei tuoi appuntamenti. Il nuovo sito è in costruzione: presto su App Store e Google Play.">
+  <link rel="canonical" href="https://www.planesy.eu/">
+  <meta name="theme-color" content="#0A4DD9">
+  <meta name="color-scheme" content="light">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PlanEsy">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:url" content="https://www.planesy.eu/">
+  <meta property="og:title" content="PlanEsy – L’App che rende easy la gestione dei tuoi appuntamenti">
+  <meta property="og:description" content="Il nuovo sito di PlanEsy è in costruzione. Presto su App Store e Google Play.">
+  <meta property="og:image" content="https://www.planesy.eu/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo PlanEsy">
+
+  <!-- Twitter card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PlanEsy – L’App che rende easy la gestione dei tuoi appuntamenti">
+  <meta name="twitter:description" content="Il nuovo sito di PlanEsy è in costruzione. Presto su App Store e Google Play.">
+  <meta name="twitter:image" content="https://www.planesy.eu/img/og-image.jpg">
+  <meta name="twitter:image:alt" content="Logo PlanEsy">
+
+  <!-- Favicon e manifest -->
+  <link rel="icon" href="img/favicon.ico" sizes="48x48">
+  <link rel="icon" href="img/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="img/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="icon" href="img/favicon-512.png" type="image/png" sizes="512x512">
+  <link rel="apple-touch-icon" href="img/favicon-180.png" sizes="180x180">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Preload: sfondo hero (stessa scelta del <picture>) e font -->
+  <link rel="preload" as="image" href="img/sfondo-mobile-4x5.jpg" media="(max-width: 1099.98px)" fetchpriority="high">
+  <link rel="preload" as="image" href="img/sfondo-desktop.jpg"
+        imagesrcset="img/sfondo-desktop-1600.jpg 1600w, img/sfondo-desktop.jpg 2576w"
+        imagesizes="min(100vw, 179.14svh)" media="(min-width: 1100px)" fetchpriority="high">
+  <link rel="preload" href="fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/fredoka-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/poppins-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page">
+    <main>
+      <picture class="hero">
+        <source media="(min-width: 1100px)"
+                srcset="img/sfondo-desktop-1600.jpg 1600w, img/sfondo-desktop.jpg 2576w"
+                sizes="min(100vw, 179.14svh)" width="2576" height="1438">
+        <img class="hero__img" src="img/sfondo-mobile-4x5.jpg" width="1080" height="1350"
+             alt="Logo PlanEsy" fetchpriority="high" decoding="async">
+      </picture>
+
+      <h1 class="slogan">
+        <span class="slogan__line slogan__line--1">L’App che rende</span>
+        <span class="slogan__line slogan__line--2"><span class="slogan__easy">easy</span> la gestione</span>
+        <span class="slogan__line slogan__line--3">dei tuoi appuntamenti</span>
+      </h1>
+
+      <section class="card" aria-labelledby="card-title">
+        <h2 class="card__title" id="card-title" lang="en">Website under construction</h2>
+        <p class="card__subtitle">Nuovo sito in arrivo</p>
+        <p class="card__stores" lang="en">Coming soon on App Store and Google Play</p>
+      </section>
+      <!-- FASE 2 (gen 2027): badge App Store e Google Play sotto la card -->
+
+      <picture class="devices">
+        <source media="(min-width: 1100px)" type="image/webp" srcset="img/dispositivi.webp" width="1158" height="1308">
+        <source media="(min-width: 1100px)" type="image/png" srcset="img/dispositivi.png" width="1158" height="1308">
+        <source type="image/webp" srcset="img/dispositivi-700.webp" width="700" height="791">
+        <img class="devices__img" src="img/dispositivi-700.png" width="700" height="791" decoding="async"
+             alt="L’app PlanEsy su tablet e smartphone: l’agenda con gli appuntamenti del giorno">
+      </picture>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer__contacts">
+        <ul class="social" role="list">
+          <li>
+            <a class="social__link" href="https://www.instagram.com/planesy.app" target="_blank" rel="noopener noreferrer" aria-label="PlanEsy su Instagram">
+              <svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                <defs>
+                  <linearGradient id="ig-grad" x1="0" y1="1" x2="1" y2="0">
+                    <stop offset="0" stop-color="#FEDA75"/>
+                    <stop offset=".25" stop-color="#FA7E1E"/>
+                    <stop offset=".5" stop-color="#D62976"/>
+                    <stop offset=".75" stop-color="#962FBF"/>
+                    <stop offset="1" stop-color="#4F5BD5"/>
+                  </linearGradient>
+                </defs>
+                <circle cx="24" cy="24" r="24" fill="url(#ig-grad)"/>
+                <rect x="13.5" y="13.5" width="21" height="21" rx="6" fill="none" stroke="#fff" stroke-width="2.8"/>
+                <circle cx="24" cy="24" r="5" fill="none" stroke="#fff" stroke-width="2.8"/>
+                <circle cx="29.9" cy="18.1" r="1.6" fill="#fff"/>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a class="social__link" href="https://www.facebook.com/share/19pUfZmNp8/" target="_blank" rel="noopener noreferrer" aria-label="PlanEsy su Facebook">
+              <svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                <circle cx="24" cy="24" r="24" fill="#1877F2"/>
+                <path fill="#fff" d="M26.6 48V29.9h5.6l.9-6.6h-6.5v-4.2c0-1.9.5-3.2 3.3-3.2h3.4V10c-.6-.1-2.6-.3-5-.3-4.9 0-8.3 3-8.3 8.6v5h-5.6v6.6H20V48z"/>
+              </svg>
+            </a>
+          </li>
+          <!-- YOUTUBE: riattivare quando il canale è online, sostituendo l'URL -->
+          <!--
+          <li>
+            <a class="social__link" href="https://www.youtube.com/@DA_COMPLETARE" target="_blank" rel="noopener noreferrer" aria-label="PlanEsy su YouTube">
+              <svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                <circle cx="24" cy="24" r="24" fill="#FF0000"/>
+                <rect x="11" y="14.5" width="26" height="19" rx="5.5" fill="#fff"/>
+                <path fill="#FF0000" d="M21 19.2v9.6l8.4-4.8z"/>
+              </svg>
+            </a>
+          </li>
+          -->
+        </ul>
+
+        <a class="email" href="mailto:info@planesy.eu">
+          <svg class="icon icon--email" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+            <rect width="48" height="48" rx="10" fill="#0A4DD9"/>
+            <rect x="8.5" y="13" width="31" height="22" rx="3.5" fill="#fff"/>
+            <path d="M11.5 16.5 24 26l12.5-9.5" fill="none" stroke="#0A4DD9" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="email__text">info@planesy.eu</span>
+        </a>
+      </div>
+
+      <a class="twina" href="https://twin-a.com" target="_blank" rel="noopener noreferrer" lang="en">
+        <span class="twina__label">A product by</span>
+        <img class="twina__logo" src="img/twin-a-logo.png" width="991" height="240" alt="Twin-A" loading="lazy" decoding="async">
+      </a>
+      <!-- FASE 2 (gen 2027): Privacy · Termini · P.IVA · sede -->
+    </footer>
+  </div>
+</body>
+</html>

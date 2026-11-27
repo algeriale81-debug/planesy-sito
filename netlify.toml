@@ -1,0 +1,67 @@
+# PlanEsy – sito statico, nessuna build.
+[build]
+  publish = "."
+
+# --- Redirect dominio nudo -> www ---------------------------------------
+[[redirects]]
+  from = "https://planesy.eu/*"
+  to = "https://www.planesy.eu/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://planesy.eu/*"
+  to = "https://www.planesy.eu/:splat"
+  status = 301
+  force = true
+
+# favicon richiesta dai browser alla radice
+[[redirects]]
+  from = "/favicon.ico"
+  to = "/img/favicon.ico"
+  status = 200
+
+# File di progetto che non devono essere pubblicati
+[[redirects]]
+  from = "/CLAUDE.md"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/netlify.toml"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/riferimento/*"
+  to = "/404"
+  status = 404
+  force = true
+
+# --- Header di sicurezza ------------------------------------------------
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+
+# --- Cache (7 giorni, senza immutable: i file non hanno hash nel nome) ---
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/site.webmanifest"
+  [headers.values]
+    Content-Type = "application/manifest+json; charset=utf-8"

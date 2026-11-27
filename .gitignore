@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Node (non usato nel progetto, per sicurezza)
+node_modules/
+package-lock.json
+
+# Netlify CLI
+.netlify/
+
+# Materiale di riferimento: non fa parte del sito
+riferimento/
